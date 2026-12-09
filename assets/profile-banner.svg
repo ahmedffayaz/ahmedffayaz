@@ -1,35 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="340" viewBox="0 0 1400 340" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="360" viewBox="0 0 1400 360" role="img" aria-labelledby="title desc">
   <title id="title">Ahmed Fayyaz - Senior Full-Stack Developer</title>
-  <desc id="desc">A deep navy banner with teal details and the developer's name, role, and core technologies.</desc>
+  <desc id="desc">A dark navy and teal developer profile banner with a seven-year experience panel.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#071521"/>
-      <stop offset="0.55" stop-color="#102b3c"/>
-      <stop offset="1" stop-color="#123b50"/>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07131f"/>
+      <stop offset="0.52" stop-color="#10283a"/>
+      <stop offset="1" stop-color="#123f52"/>
     </linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#38bdf8"/>
       <stop offset="1" stop-color="#2dd4bf"/>
     </linearGradient>
-    <radialGradient id="glow">
-      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.22"/>
+    <radialGradient id="aura">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.24"/>
       <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.2" fill="#b7e8f8" fill-opacity="0.18"/>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#c9efff" stroke-opacity="0.07" stroke-width="1"/>
     </pattern>
   </defs>
-  <rect width="1400" height="340" rx="24" fill="url(#bg)"/>
-  <circle cx="1180" cy="160" r="310" fill="url(#glow)"/>
-  <path d="M890 0h510v340H790c110-70 152-183 100-340Z" fill="url(#dots)" opacity="0.65"/>
-  <path d="M980 0c-8 104 28 186 110 246 46 34 102 59 168 75" fill="none" stroke="#67e8f9" stroke-opacity="0.17" stroke-width="2"/>
-  <path d="M1060 0c-8 82 22 144 84 190 34 25 75 44 125 58" fill="none" stroke="#67e8f9" stroke-opacity="0.22" stroke-width="2"/>
-  <circle cx="1091" cy="235" r="6" fill="#5eead4"/>
-  <circle cx="1268" cy="262" r="4" fill="#38bdf8"/>
-  <rect x="76" y="64" width="7" height="208" rx="3.5" fill="url(#accent)"/>
-  <text x="112" y="139" fill="#f8fafc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="58" font-weight="750" letter-spacing="1">AHMED FAYYAZ</text>
-  <text x="115" y="190" fill="#bae6fd" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="27" font-weight="600" letter-spacing="2.5">SENIOR FULL-STACK DEVELOPER</text>
-  <text x="115" y="236" fill="#d4e5ef" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400">Laravel  &#183;  Symfony  &#183;  Vue.js  &#183;  Nuxt.js  &#183;  MySQL</text>
-  <rect x="115" y="259" width="68" height="4" rx="2" fill="url(#accent)"/>
-  <text x="115" y="294" fill="#90aab9" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" letter-spacing="2">PRODUCT ENGINEERING</text>
+  <rect width="1400" height="360" rx="26" fill="url(#background)"/>
+  <circle cx="1200" cy="170" r="360" fill="url(#aura)"/>
+  <path d="M850 0h550v360H790c118-79 153-202 60-360Z" fill="url(#grid)"/>
+  <path d="M945 0c-8 95 29 165 111 212 49 28 104 48 166 59" fill="none" stroke="#67e8f9" stroke-opacity="0.16" stroke-width="2"/>
+  <path d="M1038 0c-7 70 21 121 83 156 34 20 71 34 111 42" fill="none" stroke="#67e8f9" stroke-opacity="0.2" stroke-width="2"/>
+  <circle cx="1057" cy="158" r="4" fill="#5eead4"/>
+  <circle cx="1220" cy="199" r="5" fill="#38bdf8"/>
+  <rect x="76" y="66" width="7" height="222" rx="3.5" fill="url(#accent)"/>
+  <text x="112" y="145" fill="#f8fafc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="59" font-weight="750" letter-spacing="1">AHMED FAYYAZ</text>
+  <text x="115" y="198" fill="#bae6fd" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="25" font-weight="600" letter-spacing="2.2">SENIOR FULL-STACK DEVELOPER</text>
+  <text x="115" y="242" fill="#d4e5ef" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18">Laravel  &#183;  Symfony  &#183;  Vue.js  &#183;  Nuxt.js  &#183;  MySQL</text>
+  <rect x="115" y="264" width="72" height="4" rx="2" fill="url(#accent)"/>
+  <text x="115" y="300" fill="#9ab2c1" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" letter-spacing="2">PRODUCT ENGINEERING  /  LAHORE, PAKISTAN</text>
+  <rect x="1002" y="68" width="322" height="224" rx="20" fill="#0a1b29" fill-opacity="0.72" stroke="#b9ecff" stroke-opacity="0.2"/>
+  <rect x="1026" y="92" width="34" height="4" rx="2" fill="url(#accent)"/>
+  <text x="1026" y="168" fill="#f8fafc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="64" font-weight="750">7+</text>
+  <text x="1150" y="147" fill="#bae6fd" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1.5">YEARS</text>
+  <text x="1150" y="170" fill="#9ab2c1" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" letter-spacing="1">PROFESSIONAL</text>
+  <text x="1028" y="202" fill="#9ab2c1" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" letter-spacing="1.4">BUILDING BUSINESS SOFTWARE</text>
+  <path d="M1028 222h270" stroke="#b9ecff" stroke-opacity="0.18"/>
+  <text x="1028" y="254" fill="#e2f4fc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="600">SaaS  /  ERP  /  B2B  /  E-COMMERCE</text>
 </svg>
