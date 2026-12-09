@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-banner.svg" alt="Ahmed Fayyaz, Senior Full-Stack Developer. Laravel, Symfony, Vue.js, Nuxt.js, MySQL, and 7+ years of professional experience" width="100%" />
+  <a href="#"><img src="assets/profile-banner.svg" alt="Ahmed Fayyaz, Senior Full-Stack Developer. Laravel, Symfony, Vue.js, Nuxt.js, MySQL, and 7+ years of professional experience" width="100%" /></a>
 </p>
 
 <p align="center">
