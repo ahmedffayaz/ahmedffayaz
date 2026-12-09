@@ -85,10 +85,10 @@ Customer journeys for relocation, travel, luggage, parcels, and courier services
 
 ---
 
-<p align="center"><sub>Thoughtful architecture. Reliable delivery. AI that earns its place in the product.</sub></p>
-
 ## 📌 Engineering snapshot
 
 | **7+ YEARS** | **PRODUCT DOMAINS** | **END-TO-END DELIVERY** |
 |:--|:--|:--|
 | Building dependable business software | SaaS · SEO · ERP · B2B and e-commerce · logistics | APIs · integrations · workflows · responsive product UI |
+
+<p align="center"><sub>Thoughtful architecture. Reliable delivery. AI that earns its place in the product.</sub></p>
