@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="#"><img src="assets/profile-banner.svg" alt="Ahmed Fayyaz, Senior Full-Stack Developer. Laravel, Symfony, Vue.js, Nuxt.js, MySQL, and 7+ years of professional experience" width="100%" /></a>
+  <a href="#"><img src="assets/profile-banner.gif" alt="Ahmed Fayyaz, Senior Software Developer. Product engineering, platform architecture and AI integrations" width="100%" /></a>
 </p>
 
 <p align="center">
