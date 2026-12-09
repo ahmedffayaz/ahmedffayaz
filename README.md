@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-banner.gif" alt="Ahmed Fayyaz, Senior Software Developer. Product engineering, platform architecture and AI integrations" width="100%" />
+  <a href="#"><img src="assets/profile-banner.gif" alt="Ahmed Fayyaz, Senior Software Developer. Product engineering, platform architecture and AI integrations" width="100%" /></a>
 </p>
 
 <p align="center">
