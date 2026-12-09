@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-banner.svg" alt="Ahmed Fayyaz - Senior Full-Stack Software Developer" width="100%" />
+  <img src="assets/profile-banner.gif" alt="Ahmed Fayyaz, Senior Software Developer. Product engineering, platform architecture and AI integrations" width="100%" />
 </p>
 
 <p align="center">
@@ -11,8 +11,6 @@
   &nbsp; · &nbsp;
   <a href="https://github.com/ahmedffayaz">GitHub</a>
 </p>
-
-<p align="center"><strong>Senior Software Developer</strong> &nbsp; · &nbsp; Product engineering, platform architecture & AI integrations</p>
 
 ---
 
